@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/docs/">
+    <File Path="../README.md" />
+  </Folder>
+  <Folder Name="/docs/EF/">
+    <File Path="../docs/EF/Migrations.md" />
+    <File Path="../docs/EF/Migrations_Project.md" />
+  </Folder>
+  <Project Path="Platform.Api/Platform.Api.csproj" />
+  <Project Path="Platform.Shared/Platform.Shared.csproj" />
+  <Project Path="Platform.Tests/Platform.Tests.csproj" Id="dcc62aec-ed85-4dab-93d1-2b4f6c41929a" />
+</Solution>
